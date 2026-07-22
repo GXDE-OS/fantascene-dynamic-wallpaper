@@ -42,7 +42,7 @@ const QString PIC_DIR_PATH =   QDir::homePath() +
 
 #define dApp (static_cast<Application*>(QCoreApplication::instance()))
 
-#define APP_VERSION "2.0.7"
+#define APP_VERSION "2.1.2"
 
 #define MAINWINDOWWIDTH 1024
 #define MAINWINDOWHEIGHT 700
@@ -170,6 +170,7 @@ Q_SIGNALS:
     // 设置视频播放插件
     void sigSetMeidaType(VideoWidgetType type);
 
+#ifdef USE_CHARTS
     // 设置Cpu控件显示
     void setCpuVisible(bool bVisble);
     // 设置控件位置
@@ -195,6 +196,7 @@ Q_SIGNALS:
     void setMemoryBackgroundColor(const QColor &color);
     // 设置控件透明度
     void setMemoryTransparent(int value);
+#endif
 
     //设置网速控件显示
     void setNetworkVisible(bool bVisble);

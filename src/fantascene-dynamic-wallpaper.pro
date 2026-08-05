@@ -242,8 +242,9 @@ INSTALLS += target  desktop1  translations info other icon video touming
 
 target.path = $${PREFIX}/bin
 
-icon.path=$${PREFIX}/share/icons
-icon.files= $$PWD/install/fantascene-dynamic-wallpaper.png
+icon.path = $${PREFIX}/share/icons
+icon.files = $$PWD/install/fantascene-dynamic-wallpaper.png \
+             $$PWD/install/fantacy.svg
 
 desktop.path = $${PREFIX}/share/applications/
 desktop.files = $$PWD/install/fantascene-dynamic-wallpaper.desktop
